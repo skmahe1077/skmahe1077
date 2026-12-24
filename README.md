@@ -83,8 +83,15 @@ I specialize in streamlining infrastructure management, automating provisioning,
 - [IBM Champion 2026](https://www.credly.com/badges/447708db-da74-4224-ba2c-b5d4b06d3cd1/) · [IBM Influencer 2026](https://www.credly.com/badges/438e0344-dd24-467f-b05d-ead333258e57/) · [IBM Advocate 2026](https://www.credly.com/badges/6496e38a-914d-44cd-be07-2134311c543f/) · [IBM Contributor 2026](https://www.credly.com/badges/72b15913-1ddd-4e55-a242-3f59bfe759a2/)
 
 ### 🎓 **Exam Developer & Contributor**
-- **Exam Developer** – [Model Context Protocol Associate](https://www.credly.com/badges/4311de1e-7b41-4d71-b7b2-312d370a9764/), [PyTorch Certified Associate](https://www.credly.com/badges/5fe57b39-d140-455d-9b15-40c5c6d5cc52/), [Secure AI Associate](https://www.credly.com/badges/db4c2c1d-44d2-4f23-b7b7-5b6441c9ab90/) (The Linux Foundation)
-- **Exam Contributor** – [Kubernetes and Cloud Native Associate](https://www.credly.com/badges/c85dd6db-42fc-4fdf-a0a0-a0e10f131015/), [Linux Foundation Certified IT Associate](https://www.credly.com/badges/cb8f22a9-8b76-4545-943b-5dc783493c91/), [Certified Cloud Native Platform Engineering Associate](https://www.credly.com/badges/cc3f9496-e616-407e-a74b-82106db661e0/)
+**Exam Developer** (The Linux Foundation)
+- [Model Context Protocol Associate](https://www.credly.com/badges/4311de1e-7b41-4d71-b7b2-312d370a9764/)
+- [PyTorch Certified Associate](https://www.credly.com/badges/5fe57b39-d140-455d-9b15-40c5c6d5cc52/)
+- [Secure AI Associate](https://www.credly.com/badges/db4c2c1d-44d2-4f23-b7b7-5b6441c9ab90/)
+
+**Exam Contributor**
+- [Kubernetes and Cloud Native Associate](https://www.credly.com/badges/c85dd6db-42fc-4fdf-a0a0-a0e10f131015/)
+- [Linux Foundation Certified IT Associate](https://www.credly.com/badges/cb8f22a9-8b76-4545-943b-5dc783493c91/)
+- [Certified Cloud Native Platform Engineering Associate](https://www.credly.com/badges/cc3f9496-e616-407e-a74b-82106db661e0/)
 
 See all badges → [Credly profile](https://www.credly.com/users/mahendran-selvakumar/badges)
 
