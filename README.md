@@ -80,8 +80,7 @@ Senior Cloud & DevSecOps Engineer designing, automating, and securing cloud-nati
 
 ---
 
-<details>
-<summary><h3>📜 Certifications</h3></summary>
+### 📜 **Certifications**
 
 **Kubernetes & Cloud Native**
 
@@ -122,7 +121,7 @@ Senior Cloud & DevSecOps Engineer designing, automating, and securing cloud-nati
 
 See all badges → [Credly profile](https://www.credly.com/users/mahendran-selvakumar/badges)
 
-</details>
+---
 
 <details>
 <summary><h3>📘 Courses Completed</h3></summary>
@@ -153,8 +152,7 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 
 </details>
 
-<details>
-<summary><h3>🌟 Recognition, Ambassador Roles & Community</h3></summary>
+### 🌟 **Recognition, Ambassador Roles & Community**
 
 **Recognition & Community**
 
@@ -178,8 +176,6 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 - [West Midlands Hashicorp User group - Linkedin](https://www.linkedin.com/company/west-midlands-hashicorp-user-group-hug/)
 - [Cloud Native Birmingham ](https://community.cncf.io/cloud-native-birmingham/)
 - [Cloud Native Birmingham - Linkedin](https://www.linkedin.com/company/cloud-native-birmingham/)
-
-</details>
 
 ---
 
