@@ -67,8 +67,7 @@ Senior Cloud & DevSecOps Engineer designing, automating, and securing cloud-nati
 
 ---
 
-<details>
-<summary><h3>🎓 Exam Developer & Contributor</h3></summary>
+### 🎓 **Exam Developer & Contributor**
 
 **Exam Developer** (The Linux Foundation)
 
@@ -94,7 +93,7 @@ Senior Cloud & DevSecOps Engineer designing, automating, and securing cloud-nati
 - [Linux Foundation Certified IT Associate](https://www.credly.com/badges/cb8f22a9-8b76-4545-943b-5dc783493c91/)
 - [Certified Cloud Native Platform Engineering Associate](https://www.credly.com/badges/cc3f9496-e616-407e-a74b-82106db661e0/)
 
-</details>
+---
 
 <details>
 <summary><h3>📜 Certifications</h3></summary>
