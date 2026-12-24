@@ -90,6 +90,7 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 
 ### 🤖 **AI & Agentic Contributions**
 - [**Agentic AI Foundation Senior Ambassador (Level 5)**](https://www.credly.com/badges/1520bd9b-4a79-47b0-8b31-2b7bfb50ed68/) – The Linux Foundation
+
 **Contribution Badges** (Agentic AI Foundation)
 - [Agentic AI Foundation Ambassador: Build Along Boss](https://www.credly.com/badges/1404d8db-32dd-485f-ac33-5f2c912fbbd1/)
 - [Agentic AI Foundation Ambassador: Patch Pilot](https://www.credly.com/badges/3a28d4d5-5aa9-4433-9ac7-4a38d0ad32fc/)
