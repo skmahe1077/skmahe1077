@@ -1,35 +1,75 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:6E56CF&height=200&section=header&text=Mahendran%20Selvakumar&fontSize=42&fontColor=ffffff&desc=Senior%20Cloud%20%26%20DevSecOps%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" alt="header banner" />
+</p>
 
-### Hi there 👋, I'm Mahendran Selvakumar
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6E56CF&center=true&vCenter=true&width=600&lines=Agentic+AI+%7C+MCP+%7C+AI+Security;Kubestronaut+%7C+IBM+Champion;Platform+Engineering+%7C+Cloud+Native" alt="typing banner" />
+</p>
 
 Welcome to my GitHub profile! I'm a **Senior Cloud & DevSecOps Engineer** with deep expertise in orchestrating containerized applications, managing cloud infrastructure, and securing agentic AI systems. I have honed my skills in **AWS**, **Azure**, **Terraform**, **Kubernetes**, **Docker**, **MCP**, and **Agentic AI** to streamline deployment workflows, automate infrastructure management, and build secure, scalable cloud and AI solutions.
 
+---
 
-<h2>Techology Stack and Experience 💻</h2>
+<h2 align="center">Techology Stack and Experience 💻</h2>
 
-<p>
-  
-  <img alt="Amazon Web Services" src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white" width="80" height="30"/>
-  <img alt="terraform" src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=Terraform&logoColor=white" width="110" height="30" />
-  <img alt="vault" src="https://img.shields.io/badge/Vault-FFD814?style=for-the-badge&logo=Vault&logoColor=black" width="80" height="30" />
-  <img alt="consul" src="https://img.shields.io/badge/Consul-E03875?style=for-the-badge&logo=Consul&logoColor=white" width="100" height="30" />
-  <img alt="Github" src="https://img.shields.io/badge/GitHub-%23121011.svg?style=flat-square&logo=Github&logoColor=white" width="100" height="30"/>
-  <img alt="Docker" src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" width="90" height="30"/>
-  <img alt="kubernetes" src="https://img.shields.io/badge/Kubernetes-326ce5.svg?&style=flat-square&logo=Kubernetes&logoColor=white" width="130" height="30"/>
-  <img alt="Ansible" src="https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white" width="130" height="30"/>
-  <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=Jenkins&logoColor=white" width="130" height="30"/>
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/-Github_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" width="130" height="30"/>
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" width="130" height="30"/>
-  <img alt="MCP" src="https://img.shields.io/badge/MCP-6E56CF?style=for-the-badge&logoColor=white" width="100" height="30"/>
-  <img alt="Agentic AI" src="https://img.shields.io/badge/Agentic_AI-FF6F00?style=for-the-badge&logoColor=white" width="140" height="30"/>
-  <img alt="AI Security" src="https://img.shields.io/badge/AI_Security-B91C1C?style=for-the-badge&logoColor=white" width="140" height="30"/>
-  <img alt="ArgoCD" src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" width="110" height="30"/>
-  <img alt="Istio" src="https://img.shields.io/badge/Istio-466BB0?style=for-the-badge&logo=istio&logoColor=white" width="100" height="30"/>
+<p align="center">
+  <img alt="Amazon Web Services" src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
+  <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white"/>
+  <img alt="terraform" src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=Terraform&logoColor=white"/>
+  <img alt="vault" src="https://img.shields.io/badge/Vault-FFD814?style=for-the-badge&logo=Vault&logoColor=black"/>
+  <img alt="consul" src="https://img.shields.io/badge/Consul-E03875?style=for-the-badge&logo=Consul&logoColor=white"/>
+  <img alt="Github" src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=Github&logoColor=white"/>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-46a2f1?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img alt="kubernetes" src="https://img.shields.io/badge/Kubernetes-326ce5?style=for-the-badge&logo=Kubernetes&logoColor=white"/>
+  <img alt="Ansible" src="https://img.shields.io/badge/ansible-1A1918?style=for-the-badge&logo=ansible&logoColor=white"/>
+  <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=Jenkins&logoColor=white"/>
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/Github_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-6E56CF?style=for-the-badge&logoColor=white"/>
+  <img alt="Agentic AI" src="https://img.shields.io/badge/Agentic_AI-FF6F00?style=for-the-badge&logoColor=white"/>
+  <img alt="AI Security" src="https://img.shields.io/badge/AI_Security-B91C1C?style=for-the-badge&logoColor=white"/>
+  <img alt="ArgoCD" src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white"/>
+  <img alt="Istio" src="https://img.shields.io/badge/Istio-466BB0?style=for-the-badge&logo=istio&logoColor=white"/>
+</p>
 
-  
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=skmahe1077&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=skmahe1077&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=skmahe1077&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
 ### 💼 **Professional Experience**
 Senior Cloud & DevSecOps Engineer designing, automating, and securing cloud-native infrastructure across **AWS** and **Azure**. I specialize in **Platform Engineering** and building scalable, resilient platforms using **Kubernetes**, **Terraform**, CI/CD, and **HashiCorp Vault**, with hands-on experience across EKS/ECS, GitHub Actions, and secrets management. I bring growing expertise in **Agentic AI**, **MCP (Model Context Protocol)**, and **AI security**, building open-source MCP servers and contributing as a Subject Matter Expert to The Linux Foundation's MCP and Secure AI Associate certifications, alongside open-source contributions and technical speaking across the cloud-native community.
 
-### 🎓 **Exam Developer & Contributor**
+### 🧠 **Open Source AI Projects**
+- [multicloud-security-mcp](https://github.com/skmahe1077/multicloud-security-mcp): Unified MCP server for AWS, Azure & GCP security: threat detection, IAM analysis, compliance, and SIEM correlation
+- [multicloud-costopti-mcp](https://github.com/skmahe1077/multicloud-costopti-mcp): Multi-cloud cost optimization MCP server for AWS, Azure, and GCP with FinOps visibility and rightsizing recommendations
+- [aws-wa-mcp-server](https://github.com/skmahe1077/aws-wa-mcp-server): MCP server for the AWS Well-Architected Framework
+- [agentgateway_mcp_firewall](https://github.com/skmahe1077/agentgateway_mcp_firewall): agentgateway MCP Firewall with an MCP Security Auditor Agent for securing and governing MCP server access
+- [k8s-docs-mcp-server](https://github.com/skmahe1077/k8s-docs-mcp-server): MCP server for Kubernetes documentation
+
+### 🤖 **AI & Agentic Contributions**
+- [**Agentic AI Foundation Senior Ambassador (Level 5)**](https://www.credly.com/badges/1520bd9b-4a79-47b0-8b31-2b7bfb50ed68/) – The Linux Foundation
+
+**Contribution Badges** (Agentic AI Foundation)
+- [Agentic AI Foundation Ambassador: Build Along Boss](https://www.credly.com/badges/1404d8db-32dd-485f-ac33-5f2c912fbbd1/)
+- [Agentic AI Foundation Ambassador: Patch Pilot](https://www.credly.com/badges/3a28d4d5-5aa9-4433-9ac7-4a38d0ad32fc/)
+- [Agentic AI Foundation Ambassador: Room Rallier](https://www.credly.com/badges/68d2d6ef-b79f-4535-ba0a-c27f5b60394b/)
+- **Speaker** – [Agentics Day: MCP + Agents EU 2026](https://www.credly.com/badges/52b6e1fb-2a25-4226-84d1-b1af44bd789c/) · [Cloud Native AI + Inference Day North America 2026](https://www.credly.com/badges/7f2535a4-be02-4d30-80c5-6b4aa5dae777/) · [Cloud Native Sustainability Month 2026](https://www.credly.com/badges/f4fe343a-b0a1-4da7-915d-7b5cb192463d/)
+- [**Organizer – Cloud Native Sustainability Month**](https://www.credly.com/badges/65b71c86-b1f8-46dc-8516-8604323bec92/) (The Linux Foundation)
+- [**Hackathon for MCP and AI Agents 2026**](https://www.credly.com/badges/743b0920-c10b-415c-8b22-6b09d5e88895/) – Participant
+- Published [`multicloud-security-mcp`](https://github.com/skmahe1077/multicloud-security-mcp) to npm & PyPI
+
+---
+
+<details>
+<summary><h3>🎓 Exam Developer & Contributor</h3></summary>
+
 **Exam Developer** (The Linux Foundation)
 - [Model Context Protocol Associate](https://www.credly.com/badges/4311de1e-7b41-4d71-b7b2-312d370a9764/)
 - [PyTorch Certified Associate](https://www.credly.com/badges/5fe57b39-d140-455d-9b15-40c5c6d5cc52/)
@@ -40,7 +80,10 @@ Senior Cloud & DevSecOps Engineer designing, automating, and securing cloud-nati
 - [Linux Foundation Certified IT Associate](https://www.credly.com/badges/cb8f22a9-8b76-4545-943b-5dc783493c91/)
 - [Certified Cloud Native Platform Engineering Associate](https://www.credly.com/badges/cc3f9496-e616-407e-a74b-82106db661e0/)
 
-### 📜 **Certifications**
+</details>
+
+<details>
+<summary><h3>📜 Certifications</h3></summary>
 
 **Kubernetes & Cloud Native**
 - [**Kubestronaut**](https://www.credly.com/badges/c3263b9d-c226-45de-810a-2eb4c626a389/) – The Linux Foundation
@@ -67,7 +110,11 @@ Senior Cloud & DevSecOps Engineer designing, automating, and securing cloud-nati
 
 See all badges → [Credly profile](https://www.credly.com/users/mahendran-selvakumar/badges)
 
-### 📘 **Courses Completed**
+</details>
+
+<details>
+<summary><h3>📘 Courses Completed</h3></summary>
+
 - [Calico Virtualization Operator - Level 1 – Tigera](https://www.credly.com/badges/e4705361-636c-47c1-ba6d-984d620f7966/)
 - [Istio Service Mesh – KodeKloud](https://learn.kodekloud.com/user/certificate/6f917115-1fd5-4751-9b82-b4332d5ab9ac)
 - [Kustomize – KodeKloud](https://learn.kodekloud.com/user/certificate/3238ae3c-b642-42b7-9512-3b7d63683b36)
@@ -76,7 +123,11 @@ See all badges → [Credly profile](https://www.credly.com/users/mahendran-selva
 - [Kubernetes Administrator – Edureka](https://www.edureka.co/my-certificate/38da833a1b834eb65a746bbfc73263d3)
 - [LFC102: Inclusive Open Source Community Orientation](https://www.credly.com/earner/earned/badge/eb5e395e-b3c7-4931-b91e-2ff56a51fab5)
 
-### 🎤 **Talks & Conference Sessions**
+</details>
+
+<details>
+<summary><h3>🎤 Talks & Conference Sessions</h3></summary>
+
 - [Who Let the Agent in? Securing Agentic AI with Non-human Identity in Cloud Native Infrastructure](https://www.youtube.com/watch?v=yXCkXVS92zQ) – CNCF / KubeCon
 - [GSDC Learning Series: The Future of Forward Deployed Engineering](https://www.youtube.com/watch?v=2e8EUP9pcUQ) – Global Skill Development Council
 - [Lightning Talk: How I Built My Laptop Into an MCP Server To Create Secure Cloud Native Infrastructure](https://www.youtube.com/watch?v=ZrBQcK8iC24) – CNCF / KubeCon (Agentics Day)
@@ -88,29 +139,15 @@ See all badges → [Credly profile](https://www.credly.com/users/mahendran-selva
 
 See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com/playlist?list=PLvZUNgq8Zue_qSv8O00eZNqVBHsGITKap)
 
-### 🧠 **Open Source AI Projects**
-- [multicloud-security-mcp](https://github.com/skmahe1077/multicloud-security-mcp): Unified MCP server for AWS, Azure & GCP security: threat detection, IAM analysis, compliance, and SIEM correlation
-- [multicloud-costopti-mcp](https://github.com/skmahe1077/multicloud-costopti-mcp): Multi-cloud cost optimization MCP server for AWS, Azure, and GCP with FinOps visibility and rightsizing recommendations
-- [aws-wa-mcp-server](https://github.com/skmahe1077/aws-wa-mcp-server): MCP server for the AWS Well-Architected Framework
-- [agentgateway_mcp_firewall](https://github.com/skmahe1077/agentgateway_mcp_firewall): agentgateway MCP Firewall with an MCP Security Auditor Agent for securing and governing MCP server access
-- [k8s-docs-mcp-server](https://github.com/skmahe1077/k8s-docs-mcp-server): MCP server for Kubernetes documentation
+</details>
 
-### 🤖 **AI & Agentic Contributions**
-- [**Agentic AI Foundation Senior Ambassador (Level 5)**](https://www.credly.com/badges/1520bd9b-4a79-47b0-8b31-2b7bfb50ed68/) – The Linux Foundation
+<details>
+<summary><h3>🌟 Recognition, Ambassador Roles & Community</h3></summary>
 
-**Contribution Badges** (Agentic AI Foundation)
-- [Agentic AI Foundation Ambassador: Build Along Boss](https://www.credly.com/badges/1404d8db-32dd-485f-ac33-5f2c912fbbd1/)
-- [Agentic AI Foundation Ambassador: Patch Pilot](https://www.credly.com/badges/3a28d4d5-5aa9-4433-9ac7-4a38d0ad32fc/)
-- [Agentic AI Foundation Ambassador: Room Rallier](https://www.credly.com/badges/68d2d6ef-b79f-4535-ba0a-c27f5b60394b/)
-- **Speaker** – [Agentics Day: MCP + Agents EU 2026](https://www.credly.com/badges/52b6e1fb-2a25-4226-84d1-b1af44bd789c/) · [Cloud Native AI + Inference Day North America 2026](https://www.credly.com/badges/7f2535a4-be02-4d30-80c5-6b4aa5dae777/) · [Cloud Native Sustainability Month 2026](https://www.credly.com/badges/f4fe343a-b0a1-4da7-915d-7b5cb192463d/)
-- [**Organizer – Cloud Native Sustainability Month**](https://www.credly.com/badges/65b71c86-b1f8-46dc-8516-8604323bec92/) (The Linux Foundation)
-- [**Hackathon for MCP and AI Agents 2026**](https://www.credly.com/badges/743b0920-c10b-415c-8b22-6b09d5e88895/) – Participant
-- Published [`multicloud-security-mcp`](https://github.com/skmahe1077/multicloud-security-mcp) to npm & PyPI
-
-### 🌟 **Recognition & Community**
+**Recognition & Community**
 - [IBM Champion 2026](https://www.credly.com/badges/447708db-da74-4224-ba2c-b5d4b06d3cd1/) · [IBM Influencer 2026](https://www.credly.com/badges/438e0344-dd24-467f-b05d-ead333258e57/) · [IBM Advocate 2026](https://www.credly.com/badges/6496e38a-914d-44cd-be07-2134311c543f/) · [IBM Contributor 2026](https://www.credly.com/badges/72b15913-1ddd-4e55-a242-3f59bfe759a2/)
 
-### 🏅 **Ambassador Roles**
+**Ambassador Roles**
 - **AWS Ambassador – AWS**
 - **HashiCorp Ambassador – HashiCorp**
 - **AWS Community Builder – AWS**
@@ -118,16 +155,19 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 - **Calico Big Cat Ambassador – Project Calico**
 - **Foundation Member – Finops**
 
-### **Organizer**
-**West Midlands Hashicorp User Group(HUG)**
+**Organizer – West Midlands HashiCorp User Group (HUG)**
 - [West Midlands Hashicorp User group - Meetup](https://www.meetup.com/west-midlands-hashicorp-user-group/)
 - [West Midlands Hashicorp User group - Linkedin](https://www.linkedin.com/company/west-midlands-hashicorp-user-group-hug/)
 - [Cloud Native Birmingham ](https://community.cncf.io/cloud-native-birmingham/)
 - [Cloud Native Birmingham - Linkedin](https://www.linkedin.com/company/cloud-native-birmingham/)
 
+</details>
+
+---
+
 ### ⚡ **Fun Fact**
 I enjoy continuously exploring new cloud technologies and open-source tools to stay at the forefront of DevOps innovation, while also mentoring and sharing knowledge with the community.
 
-## Profile Views
-
-<h2 align="center"> <img src="https://komarev.com/ghpvc/?username=skmahe1077" alt="Mahendran Selvakumar" /> <h2>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=skmahe1077&style=for-the-badge&color=6E56CF" alt="Profile Views" />
+</p>
