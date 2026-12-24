@@ -27,7 +27,7 @@ Welcome to my GitHub profile! I'm an experienced **DevOps Engineer** with deep e
 
   
 ### 💼 **Professional Experience**
-I specialize in streamlining infrastructure management, automating provisioning, and ensuring secure, consistent cloud deployments across hybrid environments. By leveraging tools such as **Terraform** for Infrastructure as Code (IaC), **HashiCorp Vault** for secrets management, and **Ansible** for configuration management, I focus on driving operational efficiency and improving deployment pipelines.
+Senior Cloud & DevSecOps Engineer designing, automating, and securing cloud-native infrastructure across **AWS** and **Azure**. I specialize in building scalable, resilient platforms using **Kubernetes**, **Terraform**, CI/CD, and **HashiCorp Vault**, with hands-on experience across EKS/ECS, GitHub Actions, and secrets management. I bring growing expertise in **Agentic AI**, **MCP (Model Context Protocol)**, and **AI security** — building open-source MCP servers and contributing as a Subject Matter Expert to The Linux Foundation's MCP and Secure AI Associate certifications — alongside open-source contributions and technical speaking across the cloud-native community.
 
 ### 🎓 **Exam Developer & Contributor**
 **Exam Developer** (The Linux Foundation)
