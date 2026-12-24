@@ -71,11 +71,25 @@ Senior Cloud & DevSecOps Engineer designing, automating, and securing cloud-nati
 <summary><h3>🎓 Exam Developer & Contributor</h3></summary>
 
 **Exam Developer** (The Linux Foundation)
+
+<p align="left">
+<a href="https://www.credly.com/badges/4311de1e-7b41-4d71-b7b2-312d370a9764/"><img src="https://images.credly.com/size/150x150/images/cdd82cec-9864-4783-b705-33bb721630fe/blob" width="100" height="100" alt="Model Context Protocol Associate"/></a>
+<a href="https://www.credly.com/badges/5fe57b39-d140-455d-9b15-40c5c6d5cc52/"><img src="https://images.credly.com/size/150x150/images/e765c235-1c94-4b04-9e79-be61f8c10507/blob" width="100" height="100" alt="PyTorch Certified Associate"/></a>
+<a href="https://www.credly.com/badges/db4c2c1d-44d2-4f23-b7b7-5b6441c9ab90/"><img src="https://images.credly.com/size/150x150/images/2e0f4985-427d-47f6-a428-e34537b8b1d6/blob" width="100" height="100" alt="Secure AI Associate"/></a>
+</p>
+
 - [Model Context Protocol Associate](https://www.credly.com/badges/4311de1e-7b41-4d71-b7b2-312d370a9764/)
 - [PyTorch Certified Associate](https://www.credly.com/badges/5fe57b39-d140-455d-9b15-40c5c6d5cc52/)
 - [Secure AI Associate](https://www.credly.com/badges/db4c2c1d-44d2-4f23-b7b7-5b6441c9ab90/)
 
 **Exam Contributor**
+
+<p align="left">
+<a href="https://www.credly.com/badges/c85dd6db-42fc-4fdf-a0a0-a0e10f131015/"><img src="https://images.credly.com/size/150x150/images/fce0f8bc-4b6e-4979-a66a-5d5a8bee7a74/image.png" width="100" height="100" alt="Kubernetes and Cloud Native Associate"/></a>
+<a href="https://www.credly.com/badges/cb8f22a9-8b76-4545-943b-5dc783493c91/"><img src="https://images.credly.com/size/150x150/images/79d6b937-c8b2-4283-8afe-cc3516f0d55e/image.png" width="100" height="100" alt="Linux Foundation Certified IT Associate"/></a>
+<a href="https://www.credly.com/badges/cc3f9496-e616-407e-a74b-82106db661e0/"><img src="https://images.credly.com/size/150x150/images/4b9a5dd2-c8f1-4108-bc6f-69a58d458baf/blob" width="100" height="100" alt="Certified Cloud Native Platform Engineering Associate"/></a>
+</p>
+
 - [Kubernetes and Cloud Native Associate](https://www.credly.com/badges/c85dd6db-42fc-4fdf-a0a0-a0e10f131015/)
 - [Linux Foundation Certified IT Associate](https://www.credly.com/badges/cb8f22a9-8b76-4545-943b-5dc783493c91/)
 - [Certified Cloud Native Platform Engineering Associate](https://www.credly.com/badges/cc3f9496-e616-407e-a74b-82106db661e0/)
