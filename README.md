@@ -4,14 +4,6 @@
 Welcome to my GitHub profile! I'm an experienced **DevOps Engineer** with deep expertise in orchestrating containerized applications and managing cloud infrastructure. Over the years, I have honed my skills in **AWS**,**Terraform**, **Kubernetes**, **Docker**, and a variety of DevOps tools to streamline deployment workflows, automate infrastructure management, and ensure secure, scalable cloud solutions.
 
 
-## **Connect with Me On Social Media** 🤝🏻
-
-<h3 align="left">
-<a href="https://www.linkedin.com/in/mahendran-selvakumar-36444a77/"><img src="https://img.icons8.com/color/96/000000/linkedin.png" alt="linkedin"/></a>
-<a href="https://x.com/devopstronaut" target="_blank"><img src="https://img.icons8.com/color/96/000000/twitter.png" alt="twitter"/></a>
-
-<br>
-
 <h2>Techology Stack and Experience 💻</h2>
 
 <p>
