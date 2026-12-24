@@ -27,6 +27,11 @@ Welcome to my GitHub profile! I'm an experienced **DevOps Engineer** with deep e
   <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=Jenkins&logoColor=white" width="130" height="30"/>
   <img alt="GitHub Actions" src="https://img.shields.io/badge/-Github_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" width="130" height="30"/>
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" width="130" height="30"/>
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-6E56CF?style=for-the-badge&logoColor=white" width="100" height="30"/>
+  <img alt="Agentic AI" src="https://img.shields.io/badge/Agentic_AI-FF6F00?style=for-the-badge&logoColor=white" width="140" height="30"/>
+  <img alt="AI Security" src="https://img.shields.io/badge/AI_Security-B91C1C?style=for-the-badge&logoColor=white" width="140" height="30"/>
+  <img alt="ArgoCD" src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" width="110" height="30"/>
+  <img alt="Istio" src="https://img.shields.io/badge/Istio-466BB0?style=for-the-badge&logo=istio&logoColor=white" width="100" height="30"/>
 
   
 ### 💼 **Professional Experience**
