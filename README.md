@@ -48,7 +48,6 @@ I specialize in streamlining infrastructure management, automating provisioning,
 
 
 ### 🤖 **AI & Agentic Contributions**
-- **Exam Developer** – [Model Context Protocol Associate](https://www.credly.com/badges/4311de1e-7b41-4d71-b7b2-312d370a9764/), [PyTorch Certified Associate](https://www.credly.com/badges/5fe57b39-d140-455d-9b15-40c5c6d5cc52/), [Secure AI Associate](https://www.credly.com/badges/db4c2c1d-44d2-4f23-b7b7-5b6441c9ab90/) (The Linux Foundation)
 - [**Agentic AI Foundation Senior Ambassador (Level 5)**](https://www.credly.com/badges/1520bd9b-4a79-47b0-8b31-2b7bfb50ed68/) – The Linux Foundation
 - **Speaker** – [Agentics Day: MCP + Agents EU 2026](https://www.credly.com/badges/52b6e1fb-2a25-4226-84d1-b1af44bd789c/) · [Cloud Native AI + Inference Day North America 2026](https://www.credly.com/badges/7f2535a4-be02-4d30-80c5-6b4aa5dae777/) · [Cloud Native Sustainability Month 2026](https://www.credly.com/badges/f4fe343a-b0a1-4da7-915d-7b5cb192463d/)
 - [**Organizer – Cloud Native Sustainability Month**](https://www.credly.com/badges/65b71c86-b1f8-46dc-8516-8604323bec92/) (The Linux Foundation)
@@ -82,6 +81,9 @@ I specialize in streamlining infrastructure management, automating provisioning,
 
 **Recognition & Community**
 - [IBM Champion 2026](https://www.credly.com/badges/447708db-da74-4224-ba2c-b5d4b06d3cd1/) · [IBM Influencer 2026](https://www.credly.com/badges/438e0344-dd24-467f-b05d-ead333258e57/) · [IBM Advocate 2026](https://www.credly.com/badges/6496e38a-914d-44cd-be07-2134311c543f/) · [IBM Contributor 2026](https://www.credly.com/badges/72b15913-1ddd-4e55-a242-3f59bfe759a2/)
+
+### 🎓 **Exam Developer & Contributor**
+- **Exam Developer** – [Model Context Protocol Associate](https://www.credly.com/badges/4311de1e-7b41-4d71-b7b2-312d370a9764/), [PyTorch Certified Associate](https://www.credly.com/badges/5fe57b39-d140-455d-9b15-40c5c6d5cc52/), [Secure AI Associate](https://www.credly.com/badges/db4c2c1d-44d2-4f23-b7b7-5b6441c9ab90/) (The Linux Foundation)
 - **Exam Contributor** – [Kubernetes and Cloud Native Associate](https://www.credly.com/badges/c85dd6db-42fc-4fdf-a0a0-a0e10f131015/), [Linux Foundation Certified IT Associate](https://www.credly.com/badges/cb8f22a9-8b76-4545-943b-5dc783493c91/), [Certified Cloud Native Platform Engineering Associate](https://www.credly.com/badges/cc3f9496-e616-407e-a74b-82106db661e0/)
 
 See all badges → [Credly profile](https://www.credly.com/users/mahendran-selvakumar/badges)
