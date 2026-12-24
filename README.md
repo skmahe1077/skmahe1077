@@ -115,7 +115,6 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 - [IBM Champion 2026](https://www.credly.com/badges/447708db-da74-4224-ba2c-b5d4b06d3cd1/) · [IBM Influencer 2026](https://www.credly.com/badges/438e0344-dd24-467f-b05d-ead333258e57/) · [IBM Advocate 2026](https://www.credly.com/badges/6496e38a-914d-44cd-be07-2134311c543f/) · [IBM Contributor 2026](https://www.credly.com/badges/72b15913-1ddd-4e55-a242-3f59bfe759a2/)
 
 ### 🏅 **Ambassador Roles**
-- **Agentic AI Foundation Ambassador – The Linux Foundation**
 - **AWS Ambassador – AWS**
 - **HashiCorp Ambassador – HashiCorp**
 - **AWS Community Builder – AWS**
