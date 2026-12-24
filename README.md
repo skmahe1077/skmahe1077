@@ -89,11 +89,11 @@ See all badges → [Credly profile](https://www.credly.com/users/mahendran-selva
 See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com/playlist?list=PLvZUNgq8Zue_qSv8O00eZNqVBHsGITKap)
 
 ### 🧠 **Open Source AI Projects**
-- [multicloud-security-mcp](https://github.com/skmahe1077/multicloud-security-mcp) – Unified MCP server for AWS, Azure & GCP security: threat detection, IAM analysis, compliance, and SIEM correlation
-- [multicloud-costopti-mcp](https://github.com/skmahe1077/multicloud-costopti-mcp) – Multi-cloud cost optimization MCP server for AWS, Azure, and GCP with FinOps visibility and rightsizing recommendations
-- [aws-wa-mcp-server](https://github.com/skmahe1077/aws-wa-mcp-server) – MCP server for the AWS Well-Architected Framework
-- [agentgateway_mcp_firewall](https://github.com/skmahe1077/agentgateway_mcp_firewall) – agentgateway MCP Firewall with an MCP Security Auditor Agent for securing and governing MCP server access
-- [k8s-docs-mcp-server](https://github.com/skmahe1077/k8s-docs-mcp-server) – MCP server for Kubernetes documentation
+- [multicloud-security-mcp](https://github.com/skmahe1077/multicloud-security-mcp): Unified MCP server for AWS, Azure & GCP security: threat detection, IAM analysis, compliance, and SIEM correlation
+- [multicloud-costopti-mcp](https://github.com/skmahe1077/multicloud-costopti-mcp): Multi-cloud cost optimization MCP server for AWS, Azure, and GCP with FinOps visibility and rightsizing recommendations
+- [aws-wa-mcp-server](https://github.com/skmahe1077/aws-wa-mcp-server): MCP server for the AWS Well-Architected Framework
+- [agentgateway_mcp_firewall](https://github.com/skmahe1077/agentgateway_mcp_firewall): agentgateway MCP Firewall with an MCP Security Auditor Agent for securing and governing MCP server access
+- [k8s-docs-mcp-server](https://github.com/skmahe1077/k8s-docs-mcp-server): MCP server for Kubernetes documentation
 
 ### 🤖 **AI & Agentic Contributions**
 - [**Agentic AI Foundation Senior Ambassador (Level 5)**](https://www.credly.com/badges/1520bd9b-4a79-47b0-8b31-2b7bfb50ed68/) – The Linux Foundation
