@@ -27,7 +27,7 @@ Welcome to my GitHub profile! I'm a **Senior Cloud & DevSecOps Engineer** with d
 
   
 ### 💼 **Professional Experience**
-Senior Cloud & DevSecOps Engineer designing, automating, and securing cloud-native infrastructure across **AWS** and **Azure**. I specialize in building scalable, resilient platforms using **Kubernetes**, **Terraform**, CI/CD, and **HashiCorp Vault**, with hands-on experience across EKS/ECS, GitHub Actions, and secrets management. I bring growing expertise in **Agentic AI**, **MCP (Model Context Protocol)**, and **AI security** — building open-source MCP servers and contributing as a Subject Matter Expert to The Linux Foundation's MCP and Secure AI Associate certifications — alongside open-source contributions and technical speaking across the cloud-native community.
+Senior Cloud & DevSecOps Engineer designing, automating, and securing cloud-native infrastructure across **AWS** and **Azure**. I specialize in **Platform Engineering** and building scalable, resilient platforms using **Kubernetes**, **Terraform**, CI/CD, and **HashiCorp Vault**, with hands-on experience across EKS/ECS, GitHub Actions, and secrets management. I bring growing expertise in **Agentic AI**, **MCP (Model Context Protocol)**, and **AI security**, building open-source MCP servers and contributing as a Subject Matter Expert to The Linux Foundation's MCP and Secure AI Associate certifications, alongside open-source contributions and technical speaking across the cloud-native community.
 
 ### 🎓 **Exam Developer & Contributor**
 **Exam Developer** (The Linux Foundation)
