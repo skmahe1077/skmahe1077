@@ -40,31 +40,6 @@ Senior Cloud & DevSecOps Engineer designing, automating, and securing cloud-nati
 - [Linux Foundation Certified IT Associate](https://www.credly.com/badges/cb8f22a9-8b76-4545-943b-5dc783493c91/)
 - [Certified Cloud Native Platform Engineering Associate](https://www.credly.com/badges/cc3f9496-e616-407e-a74b-82106db661e0/)
 
-### 🏅 **Ambassador Roles**
-- **Agentic AI Foundation Ambassador – The Linux Foundation**
-- **AWS Ambassador – AWS**
-- **HashiCorp Ambassador – HashiCorp**
-- **AWS Community Builder – AWS**
-- **DevOps Institute Ambassador – DevOps Institute**
-- **Calico Big Cat Ambassador – Project Calico**
-- **Foundation Member – Finops**
-
-### **Organizer**
-**West Midlands Hashicorp User Group(HUG)**
-- [West Midlands Hashicorp User group - Meetup](https://www.meetup.com/west-midlands-hashicorp-user-group/)
-- [West Midlands Hashicorp User group - Linkedin](https://www.linkedin.com/company/west-midlands-hashicorp-user-group-hug/)
-- [Cloud Native Birmingham ](https://community.cncf.io/cloud-native-birmingham/)
-- [Cloud Native Birmingham - Linkedin](https://www.linkedin.com/company/cloud-native-birmingham/)
-
-
-
-### 🤖 **AI & Agentic Contributions**
-- [**Agentic AI Foundation Senior Ambassador (Level 5)**](https://www.credly.com/badges/1520bd9b-4a79-47b0-8b31-2b7bfb50ed68/) – The Linux Foundation
-- **Speaker** – [Agentics Day: MCP + Agents EU 2026](https://www.credly.com/badges/52b6e1fb-2a25-4226-84d1-b1af44bd789c/) · [Cloud Native AI + Inference Day North America 2026](https://www.credly.com/badges/7f2535a4-be02-4d30-80c5-6b4aa5dae777/) · [Cloud Native Sustainability Month 2026](https://www.credly.com/badges/f4fe343a-b0a1-4da7-915d-7b5cb192463d/)
-- [**Organizer – Cloud Native Sustainability Month**](https://www.credly.com/badges/65b71c86-b1f8-46dc-8516-8604323bec92/) (The Linux Foundation)
-- [**Hackathon for MCP and AI Agents 2026**](https://www.credly.com/badges/743b0920-c10b-415c-8b22-6b09d5e88895/) – Participant
-- Published [`multicloud-security-mcp`](https://github.com/skmahe1077/multicloud-security-mcp) to npm & PyPI
-
 ### 📜 **Certifications**
 
 **Kubernetes & Cloud Native**
@@ -89,9 +64,6 @@ Senior Cloud & DevSecOps Engineer designing, automating, and securing cloud-nati
 - [GitHub Copilot Certification](https://www.credly.com/badges/3ce2f29e-b132-43a6-8183-582061666e59/)
 - [GitHub Foundations Certification](https://www.credly.com/badges/4bab3107-3c22-482d-a1be-a130a4a4c89d/)
 - **Kubecost Technical Certification**
-
-**Recognition & Community**
-- [IBM Champion 2026](https://www.credly.com/badges/447708db-da74-4224-ba2c-b5d4b06d3cd1/) · [IBM Influencer 2026](https://www.credly.com/badges/438e0344-dd24-467f-b05d-ead333258e57/) · [IBM Advocate 2026](https://www.credly.com/badges/6496e38a-914d-44cd-be07-2134311c543f/) · [IBM Contributor 2026](https://www.credly.com/badges/72b15913-1ddd-4e55-a242-3f59bfe759a2/)
 
 See all badges → [Credly profile](https://www.credly.com/users/mahendran-selvakumar/badges)
 
@@ -120,8 +92,31 @@ See all badges → [Credly profile](https://www.credly.com/users/mahendran-selva
 - [Kubernetes Administrator – Edureka](https://www.edureka.co/my-certificate/38da833a1b834eb65a746bbfc73263d3)
 - [LFC102: Inclusive Open Source Community Orientation](https://www.credly.com/earner/earned/badge/eb5e395e-b3c7-4931-b91e-2ff56a51fab5)
 
+### 🤖 **AI & Agentic Contributions**
+- [**Agentic AI Foundation Senior Ambassador (Level 5)**](https://www.credly.com/badges/1520bd9b-4a79-47b0-8b31-2b7bfb50ed68/) – The Linux Foundation
+- **Speaker** – [Agentics Day: MCP + Agents EU 2026](https://www.credly.com/badges/52b6e1fb-2a25-4226-84d1-b1af44bd789c/) · [Cloud Native AI + Inference Day North America 2026](https://www.credly.com/badges/7f2535a4-be02-4d30-80c5-6b4aa5dae777/) · [Cloud Native Sustainability Month 2026](https://www.credly.com/badges/f4fe343a-b0a1-4da7-915d-7b5cb192463d/)
+- [**Organizer – Cloud Native Sustainability Month**](https://www.credly.com/badges/65b71c86-b1f8-46dc-8516-8604323bec92/) (The Linux Foundation)
+- [**Hackathon for MCP and AI Agents 2026**](https://www.credly.com/badges/743b0920-c10b-415c-8b22-6b09d5e88895/) – Participant
+- Published [`multicloud-security-mcp`](https://github.com/skmahe1077/multicloud-security-mcp) to npm & PyPI
 
+### 🌟 **Recognition & Community**
+- [IBM Champion 2026](https://www.credly.com/badges/447708db-da74-4224-ba2c-b5d4b06d3cd1/) · [IBM Influencer 2026](https://www.credly.com/badges/438e0344-dd24-467f-b05d-ead333258e57/) · [IBM Advocate 2026](https://www.credly.com/badges/6496e38a-914d-44cd-be07-2134311c543f/) · [IBM Contributor 2026](https://www.credly.com/badges/72b15913-1ddd-4e55-a242-3f59bfe759a2/)
 
+### 🏅 **Ambassador Roles**
+- **Agentic AI Foundation Ambassador – The Linux Foundation**
+- **AWS Ambassador – AWS**
+- **HashiCorp Ambassador – HashiCorp**
+- **AWS Community Builder – AWS**
+- **DevOps Institute Ambassador – DevOps Institute**
+- **Calico Big Cat Ambassador – Project Calico**
+- **Foundation Member – Finops**
+
+### **Organizer**
+**West Midlands Hashicorp User Group(HUG)**
+- [West Midlands Hashicorp User group - Meetup](https://www.meetup.com/west-midlands-hashicorp-user-group/)
+- [West Midlands Hashicorp User group - Linkedin](https://www.linkedin.com/company/west-midlands-hashicorp-user-group-hug/)
+- [Cloud Native Birmingham ](https://community.cncf.io/cloud-native-birmingham/)
+- [Cloud Native Birmingham - Linkedin](https://www.linkedin.com/company/cloud-native-birmingham/)
 
 ### ⚡ **Fun Fact**
 I enjoy continuously exploring new cloud technologies and open-source tools to stay at the forefront of DevOps innovation, while also mentoring and sharing knowledge with the community.
