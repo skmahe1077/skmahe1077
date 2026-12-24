@@ -49,16 +49,44 @@ I specialize in streamlining infrastructure management, automating provisioning,
 
 
 
+### 🤖 **AI & Agentic Contributions**
+- **Exam Developer** – Model Context Protocol Associate, PyTorch Certified Associate, Secure AI Associate (The Linux Foundation)
+- **Agentic AI Foundation Senior Ambassador (Level 5)** – The Linux Foundation
+- **Speaker** – Agentics Day: MCP + Agents EU 2026 · Cloud Native AI + Inference Day North America 2026 · Cloud Native Sustainability Month 2026
+- **Organizer** – Cloud Native Sustainability Month (The Linux Foundation)
+- **Hackathon for MCP and AI Agents 2026** – Participant
+- Published [`multicloud-security-mcp`](https://github.com/skmahe1077/multicloud-security-mcp) to npm & PyPI
+
 ### 📜 **Certifications**
+
+**Kubernetes & Cloud Native**
+- **Kubestronaut** – The Linux Foundation
+- CKA: Certified Kubernetes Administrator
+- CKAD: Certified Kubernetes Application Developer
+- CKS: Certified Kubernetes Security Specialist
+- KCNA: Kubernetes and Cloud Native Associate
+- KCSA: Kubernetes and Cloud Native Security Associate
+- CNPA: Certified Cloud Native Platform Engineering Associate
+
+**Cloud & Infrastructure**
 - [AWS Certified AI Practitioner – Foundational](https://www.credly.com/badges/fac1ef21-c3f3-488a-ab7d-1be8c01ab428/)
 - [AWS Certified AI Practitioner – Early Adaptor](https://www.credly.com/badges/989981f5-ba4a-4655-8744-75938114811b/)
 - [AWS Certified DevOps Engineer – Professional](https://www.credly.com/badges/cdb7ddae-becd-40ab-bd16-7be2d9f8c4d3/)
 - [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/33740b5b-54e0-4fbf-a2b0-eb799e7cd267/)
 - [HashiCorp Certified Vault Associate](https://www.credly.com/badges/5f4ebf9d-be6f-4c71-8236-1fae5fb029a2/)
 - [HashiCorp Certified Terraform Associate](https://www.credly.com/badges/fb951e61-e2f1-4daf-95c1-f8c2c0ffa59b/)
+- HashiCorp Certified: Terraform Associate (003)
+- Aviatrix ACE Associate
+- LFCA: Linux Foundation Certified IT Associate
+
+**Recognition & Community**
+- IBM Champion 2026 · IBM Influencer 2026 · IBM Advocate 2026 · IBM Contributor 2026
+- Exam Contributor – Kubernetes and Cloud Native Associate, Linux Foundation Certified IT Associate, Certified Cloud Native Platform Engineering Associate
 - [GitHub Copilot Certification](https://www.credly.com/badges/3ce2f29e-b132-43a6-8183-582061666e59/)
 - [GitHub Foundations Certification](https://www.credly.com/badges/4bab3107-3c22-482d-a1be-a130a4a4c89d/)
 - **Kubecost Technical Certification**
+
+See all badges → [Credly profile](https://www.credly.com/users/mahendran-selvakumar/badges)
 
 
 <p align="left">
