@@ -92,6 +92,18 @@ See all badges → [Credly profile](https://www.credly.com/users/mahendran-selva
 - [Kubernetes Administrator – Edureka](https://www.edureka.co/my-certificate/38da833a1b834eb65a746bbfc73263d3)
 - [LFC102: Inclusive Open Source Community Orientation](https://www.credly.com/earner/earned/badge/eb5e395e-b3c7-4931-b91e-2ff56a51fab5)
 
+### 🎤 **Talks & Conference Sessions**
+- [Who Let the Agent in? Securing Agentic AI with Non-human Identity in Cloud Native Infrastructure](https://www.youtube.com/watch?v=yXCkXVS92zQ) – CNCF / KubeCon
+- [GSDC Learning Series: The Future of Forward Deployed Engineering](https://www.youtube.com/watch?v=2e8EUP9pcUQ) – Global Skill Development Council
+- [Lightning Talk: How I Built My Laptop Into an MCP Server To Create Secure Cloud Native Infrastructure](https://www.youtube.com/watch?v=ZrBQcK8iC24) – CNCF / KubeCon (Agentics Day)
+- [Terraform Beyond CRUD: Bringing Day-2 Operations into Code](https://www.youtube.com/watch?v=tJWjz4nTTvA) – HashiCorp
+- [Stop Managing Secrets Blindly: Building Effective MultiCloud Secrets Hygiene with HCP Vault Radar (26 min)](https://www.youtube.com/watch?v=hzbQky_8Y0Y) – HashiCorp
+- [Stop Managing Secrets Blindly: Building Effective MultiCloud Secrets Hygiene with HCP Vault Radar (22 min)](https://www.youtube.com/watch?v=HE_36otw0BE) – HashiCorp
+- [The Pivotal Role of HashiCorp Vault in AWS Cloud for Secure and Scalable Infrastructure](https://www.youtube.com/watch?v=RSFEfPBLHK8) – HashiCorp
+- [Sentinel in Action: Policy as Code for Secure Terraform Workflows in HCP](https://www.youtube.com/watch?v=3C9sMUgULvY) – HashiCorp
+
+See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com/playlist?list=PLvZUNgq8Zue_qSv8O00eZNqVBHsGITKap)
+
 ### 🤖 **AI & Agentic Contributions**
 - [**Agentic AI Foundation Senior Ambassador (Level 5)**](https://www.credly.com/badges/1520bd9b-4a79-47b0-8b31-2b7bfb50ed68/) – The Linux Foundation
 - **Speaker** – [Agentics Day: MCP + Agents EU 2026](https://www.credly.com/badges/52b6e1fb-2a25-4226-84d1-b1af44bd789c/) · [Cloud Native AI + Inference Day North America 2026](https://www.credly.com/badges/7f2535a4-be02-4d30-80c5-6b4aa5dae777/) · [Cloud Native Sustainability Month 2026](https://www.credly.com/badges/f4fe343a-b0a1-4da7-915d-7b5cb192463d/)
