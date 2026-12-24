@@ -84,26 +84,40 @@ Senior Cloud & DevSecOps Engineer designing, automating, and securing cloud-nati
 <summary><h3>📜 Certifications</h3></summary>
 
 **Kubernetes & Cloud Native**
-- [**Kubestronaut**](https://www.credly.com/badges/c3263b9d-c226-45de-810a-2eb4c626a389/) – The Linux Foundation
-- [CKA: Certified Kubernetes Administrator](https://www.credly.com/badges/896db8bf-e5df-4b39-a7e5-d64cb70206c1/)
-- [CKAD: Certified Kubernetes Application Developer](https://www.credly.com/badges/c1f6284d-6778-4359-ab81-b190a9c935f1/)
-- [CKS: Certified Kubernetes Security Specialist](https://www.credly.com/badges/255bba8b-750a-4251-a685-2c4bf039a9d7/)
-- [KCNA: Kubernetes and Cloud Native Associate](https://www.credly.com/badges/0ed917b4-e6b3-458f-9718-b018216f94d0/)
-- [KCSA: Kubernetes and Cloud Native Security Associate](https://www.credly.com/badges/4e2b6c2b-c34d-4ab4-9704-6e09aded63be/)
-- [CNPA: Certified Cloud Native Platform Engineering Associate](https://www.credly.com/badges/313ccee0-61d5-4592-83c1-fed09aab26fa/)
+
+<p align="left">
+<a href="https://www.credly.com/badges/c3263b9d-c226-45de-810a-2eb4c626a389/"><img src="https://images.credly.com/size/150x150/images/cd6c6449-6814-4613-a2d3-13cf4ac5be4f/image.png" width="100" height="100" alt="Kubestronaut"/></a>
+<a href="https://www.credly.com/badges/896db8bf-e5df-4b39-a7e5-d64cb70206c1/"><img src="https://images.credly.com/size/150x150/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" width="100" height="100" alt="CKA"/></a>
+<a href="https://www.credly.com/badges/c1f6284d-6778-4359-ab81-b190a9c935f1/"><img src="https://images.credly.com/size/150x150/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" width="100" height="100" alt="CKAD"/></a>
+<a href="https://www.credly.com/badges/255bba8b-750a-4251-a685-2c4bf039a9d7/"><img src="https://images.credly.com/size/150x150/images/9945dfcb-1cca-4529-85e6-db1be3782210/kubernetes-security-specialist-logo2.png" width="100" height="100" alt="CKS"/></a>
+<a href="https://www.credly.com/badges/0ed917b4-e6b3-458f-9718-b018216f94d0/"><img src="https://images.credly.com/size/150x150/images/f28f1d88-428a-47f6-95b5-7da1dd6c1000/KCNA_badge.png" width="100" height="100" alt="KCNA"/></a>
+<a href="https://www.credly.com/badges/4e2b6c2b-c34d-4ab4-9704-6e09aded63be/"><img src="https://images.credly.com/size/150x150/images/67dd8a95-8876-4051-9cb9-3d97c204f85a/image.png" width="100" height="100" alt="KCSA"/></a>
+<a href="https://www.credly.com/badges/313ccee0-61d5-4592-83c1-fed09aab26fa/"><img src="https://images.credly.com/size/150x150/images/bf3fc97e-a12c-4567-86ea-01639b9b15fb/blob" width="100" height="100" alt="CNPA"/></a>
+</p>
 
 **Cloud & Infrastructure**
-- [AWS Certified AI Practitioner – Foundational](https://www.credly.com/badges/fac1ef21-c3f3-488a-ab7d-1be8c01ab428/)
-- [AWS Certified AI Practitioner – Early Adaptor](https://www.credly.com/badges/989981f5-ba4a-4655-8744-75938114811b/)
-- [AWS Certified DevOps Engineer – Professional](https://www.credly.com/badges/cdb7ddae-becd-40ab-bd16-7be2d9f8c4d3/)
-- [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/33740b5b-54e0-4fbf-a2b0-eb799e7cd267/)
-- [HashiCorp Certified Vault Associate](https://www.credly.com/badges/5f4ebf9d-be6f-4c71-8236-1fae5fb029a2/)
-- [HashiCorp Certified Terraform Associate](https://www.credly.com/badges/fb951e61-e2f1-4daf-95c1-f8c2c0ffa59b/)
-- [HashiCorp Certified: Terraform Associate (003)](https://www.credly.com/badges/25bd6d32-714f-492e-ab3d-ac8cfed58412/)
-- [Aviatrix ACE Associate](https://www.credly.com/badges/980518b6-9c13-4a80-9bf0-060c228cfa8b/)
-- [LFCA: Linux Foundation Certified IT Associate](https://www.credly.com/badges/8f97b080-0927-4dcf-951c-caa7e98e837a/)
-- [GitHub Copilot Certification](https://www.credly.com/badges/3ce2f29e-b132-43a6-8183-582061666e59/)
-- [GitHub Foundations Certification](https://www.credly.com/badges/4bab3107-3c22-482d-a1be-a130a4a4c89d/)
+
+<p align="left">
+<a href="https://www.credly.com/badges/fac1ef21-c3f3-488a-ab7d-1be8c01ab428/"><img src="https://images.credly.com/size/150x150/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="100" height="100" alt="AWS Certified AI Practitioner – Foundational"/></a>
+<a href="https://www.credly.com/badges/989981f5-ba4a-4655-8744-75938114811b/"><img src="https://images.credly.com/size/150x150/images/834f2c8d-2d2c-4ce7-9580-02a351c31626/image.png" width="100" height="100" alt="AWS Certified AI Practitioner – Early Adaptor"/></a>
+<a href="https://www.credly.com/badges/cdb7ddae-becd-40ab-bd16-7be2d9f8c4d3/"><img src="https://images.credly.com/size/150x150/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png" width="100" height="100" alt="AWS Certified DevOps Engineer – Professional"/></a>
+<a href="https://www.credly.com/badges/33740b5b-54e0-4fbf-a2b0-eb799e7cd267/"><img src="https://images.credly.com/size/150x150/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="100" height="100" alt="AWS Certified Solutions Architect – Associate"/></a>
+<a href="https://www.credly.com/badges/781d8fe0-ec6d-4457-aa22-fd2f6eb8d17e/"><img src="https://images.credly.com/size/150x150/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/image.png" width="100" height="100" alt="AWS Certified Security – Specialty"/></a>
+<a href="https://www.credly.com/badges/2258a13d-d801-42cf-af04-495b63524207/"><img src="https://images.credly.com/size/150x150/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob" width="100" height="100" alt="AWS Certified Generative AI Developer – Professional"/></a>
+<a href="https://www.credly.com/badges/d410b9d3-555f-476c-8b75-db8369b6cc83/"><img src="https://images.credly.com/size/150x150/images/9de9a2f7-3259-4720-bb74-095563bb1e49/blob" width="100" height="100" alt="AWS Certified Generative AI Developer – Professional Early Adopter"/></a>
+<a href="https://www.credly.com/badges/cec6addc-ed0f-4182-8db3-4531f4e36003/"><img src="https://images.credly.com/size/150x150/images/6f40bf38-1725-40d8-99a2-f6bb1bafec0e/blob" width="100" height="100" alt="AWS Agentic AI Demonstrated"/></a>
+<a href="https://www.credly.com/badges/7e4dc759-154c-45c3-9564-a9310d668742/"><img src="https://images.credly.com/size/150x150/images/88bc39e8-87f2-4e4b-8013-624d29e00e78/blob" width="100" height="100" alt="AWS Partner: Agentic AI Technical Learning Plan Assessment"/></a>
+<a href="https://www.credly.com/badges/405ac363-e4d8-49d9-a7c4-ead9da8cd510/"><img src="https://images.credly.com/size/150x150/images/f5efafe6-ebdc-485c-9ffa-3a05533e634b/blob" width="100" height="100" alt="AWS Knowledge: Amazon EKS"/></a>
+<a href="https://www.credly.com/badges/071f4afc-5346-4c41-bf29-de1074c1898c/"><img src="https://images.credly.com/size/150x150/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob" width="100" height="100" alt="Generative AI Leader Certification (Google Cloud)"/></a>
+<a href="https://www.credly.com/badges/5f4ebf9d-be6f-4c71-8236-1fae5fb029a2/"><img src="https://images.credly.com/size/150x150/images/df4166cd-84b7-444f-8972-ecc1e1f55783/blob" width="100" height="100" alt="HashiCorp Certified Vault Associate"/></a>
+<a href="https://www.credly.com/badges/fb951e61-e2f1-4daf-95c1-f8c2c0ffa59b/"><img src="https://images.credly.com/size/150x150/images/d98ebbc2-1e29-408e-b6c2-07d3116cd10f/blob" width="100" height="100" alt="HashiCorp Certified Terraform Associate"/></a>
+<a href="https://www.credly.com/badges/25bd6d32-714f-492e-ab3d-ac8cfed58412/"><img src="https://images.credly.com/size/150x150/images/6727cc49-654e-4d0d-8f17-0baa5e1be7f1/blob" width="100" height="100" alt="HashiCorp Certified: Terraform Associate (003)"/></a>
+<a href="https://www.credly.com/badges/980518b6-9c13-4a80-9bf0-060c228cfa8b/"><img src="https://images.credly.com/size/150x150/images/e3c001fd-161d-433a-a7a4-049556d6112d/blob" width="100" height="100" alt="Aviatrix ACE Associate"/></a>
+<a href="https://www.credly.com/badges/8f97b080-0927-4dcf-951c-caa7e98e837a/"><img src="https://images.credly.com/size/150x150/images/a2c14e0a-56cb-4990-809a-23b0850c1f96/Training_Badges_LFCA_for_acclaim.png" width="100" height="100" alt="LFCA"/></a>
+<a href="https://www.credly.com/badges/3ce2f29e-b132-43a6-8183-582061666e59/"><img src="https://images.credly.com/size/150x150/images/6b924fae-3cd7-4233-b012-97413c62c85d/blob" width="100" height="100" alt="GitHub Copilot Certification"/></a>
+<a href="https://www.credly.com/badges/4bab3107-3c22-482d-a1be-a130a4a4c89d/"><img src="https://images.credly.com/size/150x150/images/024d0122-724d-4c5a-bd83-cfe3c4b7a073/image.png" width="100" height="100" alt="GitHub Foundations Certification"/></a>
+</p>
+
 - **Kubecost Technical Certification**
 
 See all badges → [Credly profile](https://www.credly.com/users/mahendran-selvakumar/badges)
@@ -143,10 +157,16 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 <summary><h3>🌟 Recognition, Ambassador Roles & Community</h3></summary>
 
 **Recognition & Community**
-- [IBM Champion 2026](https://www.credly.com/badges/447708db-da74-4224-ba2c-b5d4b06d3cd1/) · [IBM Influencer 2026](https://www.credly.com/badges/438e0344-dd24-467f-b05d-ead333258e57/) · [IBM Advocate 2026](https://www.credly.com/badges/6496e38a-914d-44cd-be07-2134311c543f/) · [IBM Contributor 2026](https://www.credly.com/badges/72b15913-1ddd-4e55-a242-3f59bfe759a2/)
+
+<p align="left">
+<a href="https://www.credly.com/badges/447708db-da74-4224-ba2c-b5d4b06d3cd1/"><img src="https://images.credly.com/size/150x150/images/067f61a9-e5b6-496c-98c4-d39364201753/Champions_2026.png" width="100" height="100" alt="IBM Champion 2026"/></a>
+<a href="https://www.credly.com/badges/438e0344-dd24-467f-b05d-ead333258e57/"><img src="https://images.credly.com/size/150x150/images/5df0c934-baa6-4eaf-a58f-74045ffb4a42/Influencer_2026.png" width="100" height="100" alt="IBM Influencer 2026"/></a>
+<a href="https://www.credly.com/badges/6496e38a-914d-44cd-be07-2134311c543f/"><img src="https://images.credly.com/size/150x150/images/90f87bfa-ca6a-4a82-9d5b-ef574883c28e/Advocate_2026.png" width="100" height="100" alt="IBM Advocate 2026"/></a>
+<a href="https://www.credly.com/badges/72b15913-1ddd-4e55-a242-3f59bfe759a2/"><img src="https://images.credly.com/size/150x150/images/277a0aca-64a1-4c6e-ab91-cdba845a2335/Contributor_2026.png" width="100" height="100" alt="IBM Contributor 2026"/></a>
+</p>
 
 **Ambassador Roles**
-- **AWS Ambassador – AWS**
+- [AWS Ambassador – AWS](https://www.credly.com/badges/dd71c7de-c0e8-4061-8c05-abf658aaaaef/)
 - **HashiCorp Ambassador – HashiCorp**
 - **AWS Community Builder – AWS**
 - **DevOps Institute Ambassador – DevOps Institute**
