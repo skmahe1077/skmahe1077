@@ -106,7 +106,10 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 
 ### 🤖 **AI & Agentic Contributions**
 - [**Agentic AI Foundation Senior Ambassador (Level 5)**](https://www.credly.com/badges/1520bd9b-4a79-47b0-8b31-2b7bfb50ed68/) – The Linux Foundation
-- **Contribution Badges** – [Build Along Boss](https://www.credly.com/badges/1404d8db-32dd-485f-ac33-5f2c912fbbd1/) · [Patch Pilot](https://www.credly.com/badges/3a28d4d5-5aa9-4433-9ac7-4a38d0ad32fc/) · [Room Rallier](https://www.credly.com/badges/68d2d6ef-b79f-4535-ba0a-c27f5b60394b/) (Agentic AI Foundation)
+**Contribution Badges** (Agentic AI Foundation)
+- [Build Along Boss](https://www.credly.com/badges/1404d8db-32dd-485f-ac33-5f2c912fbbd1/)
+- [Patch Pilot](https://www.credly.com/badges/3a28d4d5-5aa9-4433-9ac7-4a38d0ad32fc/)
+- [Room Rallier](https://www.credly.com/badges/68d2d6ef-b79f-4535-ba0a-c27f5b60394b/)
 - **Speaker** – [Agentics Day: MCP + Agents EU 2026](https://www.credly.com/badges/52b6e1fb-2a25-4226-84d1-b1af44bd789c/) · [Cloud Native AI + Inference Day North America 2026](https://www.credly.com/badges/7f2535a4-be02-4d30-80c5-6b4aa5dae777/) · [Cloud Native Sustainability Month 2026](https://www.credly.com/badges/f4fe343a-b0a1-4da7-915d-7b5cb192463d/)
 - [**Organizer – Cloud Native Sustainability Month**](https://www.credly.com/badges/65b71c86-b1f8-46dc-8516-8604323bec92/) (The Linux Foundation)
 - [**Hackathon for MCP and AI Agents 2026**](https://www.credly.com/badges/743b0920-c10b-415c-8b22-6b09d5e88895/) – Participant
