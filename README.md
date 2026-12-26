@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6E56CF&center=true&vCenter=true&width=600&lines=Agentic+AI+%7C+MCP+%7C+AI+Security;Kubestronaut+%7C+IBM+Champion;Platform+Engineering+%7C+Cloud+Native" alt="typing banner" />
 </p>
 
-Welcome to my GitHub profile! I'm a **Senior Cloud & DevSecOps Engineer** with deep expertise in orchestrating containerized applications, managing cloud infrastructure, and securing agentic AI systems. I have honed my skills in **AWS**, **Azure**, **Terraform**, **Kubernetes**, **Docker**, **MCP**, and **Agentic AI** to streamline deployment workflows, automate infrastructure management, and build secure, scalable cloud and AI solutions.
+Welcome to my GitHub profile! I have deep expertise in orchestrating containerized applications, managing cloud infrastructure, and securing agentic AI systems. I have honed my skills in **AWS**, **Azure**, **Terraform**, **Kubernetes**, **Docker**, **MCP**, and **Agentic AI** to streamline deployment workflows, automate infrastructure management, and build secure, scalable cloud and AI solutions.
 
 ---
 
