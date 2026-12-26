@@ -1,0 +1,79 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.3" fill="#c7d2fe" opacity="0.55"/>
+    </pattern>
+    <clipPath id="sunClip">
+      <rect x="770" y="0" width="200" height="118"/>
+    </clipPath>
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="1200" height="280" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <rect width="1200" height="280" fill="#eef1fb"/>
+    <rect width="1200" height="280" fill="url(#dots)"/>
+
+    <!-- sun -->
+    <g clip-path="url(#sunClip)">
+      <circle cx="868" cy="118" r="52" fill="#3b4cca"/>
+    </g>
+
+    <!-- birds -->
+    <g stroke="#1b1f3b" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.85">
+      <path d="M700 58 q10 -14 20 0 q10 -14 20 0"/>
+      <path d="M742 40 q8 -11 16 0 q8 -11 16 0"/>
+      <path d="M672 78 q7 -10 14 0 q7 -10 14 0"/>
+    </g>
+
+    <!-- hills -->
+    <path d="M0 210 Q150 160 320 200 T620 195 T1000 205 T1200 185 L1200 280 L0 280 Z" fill="#3b4cca" opacity="0.14"/>
+    <path d="M0 230 Q200 185 430 222 T820 218 T1200 210 L1200 280 L0 280 Z" fill="#3b4cca" opacity="0.22"/>
+    <path d="M0 250 Q250 215 500 245 T1000 240 T1200 232 L1200 280 L0 280 Z" fill="#3b4cca" opacity="0.32"/>
+
+    <!-- wave lines over hills -->
+    <g stroke="#2f3b8f" stroke-width="1.4" fill="none" opacity="0.35">
+      <path d="M560 180 Q750 140 1180 170"/>
+      <path d="M560 192 Q750 154 1180 184"/>
+      <path d="M560 204 Q750 168 1180 198"/>
+      <path d="M560 216 Q750 182 1180 212"/>
+    </g>
+
+    <!-- walking figure -->
+    <g stroke="#1b1f3b" stroke-width="3.2" stroke-linecap="round" fill="#1b1f3b">
+      <circle cx="1052" cy="128" r="7"/>
+      <path d="M1052 136 L1050 168" fill="none"/>
+      <path d="M1050 145 L1032 158" fill="none"/>
+      <path d="M1050 145 L1068 152" fill="none"/>
+      <path d="M1050 168 L1034 200" fill="none"/>
+      <path d="M1050 168 L1064 198" fill="none"/>
+    </g>
+
+    <!-- name -->
+    <text x="46" y="110" font-size="58">
+      <tspan font-family="Helvetica, Arial, sans-serif" font-weight="800" fill="#13163a">Mahendran </tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" fill="#13163a">Selvakumar</tspan><tspan font-family="Helvetica, Arial, sans-serif" font-weight="800" fill="#3b4cca">.</tspan>
+    </text>
+
+    <!-- tagline -->
+    <text x="48" y="150" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#2a2e4a">Senior Cloud &amp; DevSecOps Engineer. I secure Agentic AI and build MCP servers.</text>
+
+    <!-- tech icon chips -->
+    <g font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700">
+      <rect x="48" y="178" width="46" height="30" rx="7" fill="#1b1f3b"/>
+      <text x="71" y="198" fill="#ffffff" text-anchor="middle">AWS</text>
+
+      <rect x="104" y="178" width="46" height="30" rx="7" fill="#5c4ee5"/>
+      <text x="127" y="198" fill="#ffffff" text-anchor="middle">TF</text>
+
+      <rect x="160" y="178" width="46" height="30" rx="7" fill="#326ce5"/>
+      <text x="183" y="198" fill="#ffffff" text-anchor="middle">K8s</text>
+
+      <rect x="216" y="178" width="60" height="30" rx="7" fill="#6e56cf"/>
+      <text x="246" y="198" fill="#ffffff" text-anchor="middle">MCP</text>
+
+      <rect x="286" y="178" width="46" height="30" rx="7" fill="#b91c1c"/>
+      <text x="309" y="198" fill="#ffffff" text-anchor="middle">AI</text>
+    </g>
+  </g>
+</svg>
