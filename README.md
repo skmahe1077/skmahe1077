@@ -251,12 +251,6 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 - Calico Big Cat Ambassador – Project Calico
 - Foundation Member – FinOps
 
-**Organizer – West Midlands HashiCorp User Group (HUG)**
-- [Meetup](https://www.meetup.com/west-midlands-hashicorp-user-group/)
-- [LinkedIn](https://www.linkedin.com/company/west-midlands-hashicorp-user-group-hug/)
-- [Cloud Native Birmingham](https://community.cncf.io/cloud-native-birmingham/)
-- [Cloud Native Birmingham on LinkedIn](https://www.linkedin.com/company/cloud-native-birmingham/)
-
 </details>
 
 ---
