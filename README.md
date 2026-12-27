@@ -224,6 +224,10 @@ See all badges → [Credly profile](https://www.credly.com/users/mahendran-selva
 - [Lightning Talk: How I Built My Laptop Into an MCP Server To Create Secure Cloud Native Infrastructure](https://www.youtube.com/watch?v=ZrBQcK8iC24) – CNCF / KubeCon (Agentics Day)
 - [Terraform Beyond CRUD: Bringing Day-2 Operations into Code](https://www.youtube.com/watch?v=tJWjz4nTTvA) – HashiCorp
 - [GSDC Learning Series: The Future of Forward Deployed Engineering](https://www.youtube.com/watch?v=2e8EUP9pcUQ) – Global Skill Development Council
+- [Stop Managing Secrets Blindly: Building Effective MultiCloud Secrets Hygiene with HCP Vault Radar (26 min)](https://www.youtube.com/watch?v=hzbQky_8Y0Y) – HashiCorp
+- [Stop Managing Secrets Blindly: Building Effective MultiCloud Secrets Hygiene with HCP Vault Radar (22 min)](https://www.youtube.com/watch?v=HE_36otw0BE) – HashiCorp
+- [The Pivotal Role of HashiCorp Vault in AWS Cloud for Secure and Scalable Infrastructure](https://www.youtube.com/watch?v=RSFEfPBLHK8) – HashiCorp
+- [Sentinel in Action: Policy as Code for Secure Terraform Workflows in HCP](https://www.youtube.com/watch?v=3C9sMUgULvY) – HashiCorp
 
 See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com/playlist?list=PLvZUNgq8Zue_qSv8O00eZNqVBHsGITKap)
 
