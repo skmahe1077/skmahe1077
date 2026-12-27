@@ -208,9 +208,11 @@ See all badges → [Credly profile](https://www.credly.com/users/mahendran-selva
 </p>
 
 **Agentic AI Foundation contribution badges**: open-source MCP servers, technical tutorials, and conference talks
-- [Build Along Boss](https://www.credly.com/badges/1404d8db-32dd-485f-ac33-5f2c912fbbd1/)
-- [Patch Pilot](https://www.credly.com/badges/3a28d4d5-5aa9-4433-9ac7-4a38d0ad32fc/)
-- [Room Rallier](https://www.credly.com/badges/68d2d6ef-b79f-4535-ba0a-c27f5b60394b/)
+<p align="left">
+<a href="https://www.credly.com/badges/1404d8db-32dd-485f-ac33-5f2c912fbbd1/"><img src="https://images.credly.com/size/150x150/images/12a8a579-1715-485d-a672-b5c03739050b/blob" width="100" height="100" alt="Build Along Boss"/></a>
+<a href="https://www.credly.com/badges/3a28d4d5-5aa9-4433-9ac7-4a38d0ad32fc/"><img src="https://images.credly.com/size/150x150/images/6ff9fbc3-1c48-4f44-8e66-6f5de29f1353/blob" width="100" height="100" alt="Patch Pilot"/></a>
+<a href="https://www.credly.com/badges/68d2d6ef-b79f-4535-ba0a-c27f5b60394b/"><img src="https://images.credly.com/size/150x150/images/f2321a7b-21b8-4cf7-93ca-d974e0f4b3e4/blob" width="100" height="100" alt="Room Rallier"/></a>
+</p>
 
 ---
 
