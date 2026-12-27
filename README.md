@@ -249,10 +249,6 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 <a href="https://www.credly.com/badges/438e0344-dd24-467f-b05d-ead333258e57/"><img src="https://images.credly.com/size/150x150/images/5df0c934-baa6-4eaf-a58f-74045ffb4a42/Influencer_2026.png" width="100" height="100" alt="IBM Influencer 2026"/></a>
 <a href="https://www.credly.com/badges/6496e38a-914d-44cd-be07-2134311c543f/"><img src="https://images.credly.com/size/150x150/images/90f87bfa-ca6a-4a82-9d5b-ef574883c28e/Advocate_2026.png" width="100" height="100" alt="IBM Advocate 2026"/></a>
 <a href="https://www.credly.com/badges/72b15913-1ddd-4e55-a242-3f59bfe759a2/"><img src="https://images.credly.com/size/150x150/images/277a0aca-64a1-4c6e-ab91-cdba845a2335/Contributor_2026.png" width="100" height="100" alt="IBM Contributor 2026"/></a>
-</p>
-
-**Ambassador roles**
-<p align="left">
 <a href="https://aws.amazon.com/developer/community/community-builders/"><img src="https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2020/07/23/AWS-CBs-blog-image.png" width="100" height="100" alt="AWS Community Builder"/></a>
 <a href="https://www.devopsinstitute.com/ambassadors/"><img src="https://www.devopsinstitute.com/wp-content/uploads/2022/05/DOI-Ambassador-Badge.png" width="100" height="100" alt="DevOps Institute Ambassador"/></a>
 </p>
