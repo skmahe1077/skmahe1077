@@ -132,7 +132,7 @@ A FastAPI service serving a scikit-learn model on Knative Serving over a multi-A
 
 ---
 
-### Selected Certifications
+### Certifications
 
 **Kubernetes and Cloud Native**
 
@@ -215,7 +215,7 @@ See all badges → [Credly profile](https://www.credly.com/users/mahendran-selva
 ---
 
 <details>
-<summary><h3>Selected Conference Talks and Professional Recognitions</h3></summary>
+<summary><h3>Conference Talks and Professional Recognitions</h3></summary>
 
 **Talks**
 - [Who Let the Agent in? Securing Agentic AI with Non-human Identity in Cloud Native Infrastructure](https://www.youtube.com/watch?v=yXCkXVS92zQ) – CNCF / KubeCon
