@@ -134,8 +134,6 @@ A FastAPI service serving a scikit-learn model on Knative Serving over a multi-A
 
 ### Selected Certifications
 
-Highlighted: [AWS Certified Generative AI Developer - Professional](https://www.credly.com/badges/2258a13d-d801-42cf-af04-495b63524207/) · [Kubestronaut](https://www.credly.com/badges/c3263b9d-c226-45de-810a-2eb4c626a389/) · [Exam Developer: PyTorch Certified Associate](https://www.credly.com/badges/5fe57b39-d140-455d-9b15-40c5c6d5cc52/)
-
 **Kubernetes and Cloud Native**
 
 <p align="left">
