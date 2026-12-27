@@ -252,8 +252,10 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 </p>
 
 **Ambassador roles**
-- AWS Community Builder – AWS
-- DevOps Institute Ambassador – DevOps Institute
+<p align="left">
+<a href="https://aws.amazon.com/developer/community/community-builders/"><img src="https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2020/07/23/AWS-CBs-blog-image.png" width="100" height="100" alt="AWS Community Builder"/></a>
+<a href="https://www.devopsinstitute.com/ambassadors/"><img src="https://www.devopsinstitute.com/wp-content/uploads/2022/05/DOI-Ambassador-Badge.png" width="100" height="100" alt="DevOps Institute Ambassador"/></a>
+</p>
 
 ---
 
