@@ -244,9 +244,7 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 <a href="https://www.credly.com/badges/f3f231a5-82cb-4a93-8a24-8d0160ca7023/"><img src="https://images.credly.com/size/150x150/images/3a60c41d-1baf-4041-9d32-712f033848d0/blob" width="100" height="100" alt="Agentic AI Foundation Ambassador"/></a>
 <a href="https://www.credly.com/badges/1520bd9b-4a79-47b0-8b31-2b7bfb50ed68/"><img src="https://images.credly.com/size/150x150/images/613e5bb1-1fc5-4c2f-8de4-99bc0e9aa6ba/blob" width="100" height="100" alt="Agentic AI Foundation Senior Ambassador (Level 5)"/></a>
 <a href="https://www.credly.com/badges/dd71c7de-c0e8-4061-8c05-abf658aaaaef/"><img src="https://images.credly.com/size/150x150/images/dc49432e-1d89-4a4b-9f18-4b05a9bf71b6/image.png" width="100" height="100" alt="AWS Ambassador"/></a>
-</p>
-
-<p align="left">
+<a href="https://www.credly.com/badges/8a732ea1-1003-457d-a7dd-d537ae23829b/"><img src="https://images.credly.com/size/150x150/images/1be1a923-f5bb-4001-94bf-468015bf1320/blob" width="100" height="100" alt="HashiCorp Ambassador 2025"/></a>
 <a href="https://www.credly.com/badges/447708db-da74-4224-ba2c-b5d4b06d3cd1/"><img src="https://images.credly.com/size/150x150/images/067f61a9-e5b6-496c-98c4-d39364201753/Champions_2026.png" width="100" height="100" alt="IBM Champion 2026"/></a>
 <a href="https://www.credly.com/badges/438e0344-dd24-467f-b05d-ead333258e57/"><img src="https://images.credly.com/size/150x150/images/5df0c934-baa6-4eaf-a58f-74045ffb4a42/Influencer_2026.png" width="100" height="100" alt="IBM Influencer 2026"/></a>
 <a href="https://www.credly.com/badges/6496e38a-914d-44cd-be07-2134311c543f/"><img src="https://images.credly.com/size/150x150/images/90f87bfa-ca6a-4a82-9d5b-ef574883c28e/Advocate_2026.png" width="100" height="100" alt="IBM Advocate 2026"/></a>
@@ -254,7 +252,6 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 </p>
 
 **Ambassador roles**
-- HashiCorp Ambassador – HashiCorp
 - AWS Community Builder – AWS
 - DevOps Institute Ambassador – DevOps Institute
 
