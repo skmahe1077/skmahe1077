@@ -253,8 +253,6 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 - HashiCorp Ambassador – HashiCorp
 - AWS Community Builder – AWS
 - DevOps Institute Ambassador – DevOps Institute
-- Calico Big Cat Ambassador – Project Calico
-- Foundation Member – FinOps
 
 ---
 
