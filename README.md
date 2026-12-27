@@ -69,35 +69,35 @@ I am a Subject Matter Expert contributing to The Linux Foundation's Model Contex
 ### Featured Engineering Projects
 
 **[ai-agent-security](https://github.com/skmahe1077/ai-agent-security)**: Non-human identity for AI agents
-Cloud-native AI agent security platform on Amazon EKS. Two agent identities (`order-agent`, `refund-agent`) hold no standing credentials: SPIRE issues short-lived SPIFFE workload identities, Envoy Gateway verifies every call and delegates authorization to Open Policy Agent, Kyverno enforces policy at admission, and Argo CD manages GitOps delivery. Built for a KubeCon + CloudNativeCon talk on moving AI agents from trusted to verified access, and validated end-to-end on a live EKS cluster.
+Cloud-native AI agent security platform on Amazon EKS. Two agent identities hold no standing credentials: SPIRE issues short-lived identities, Envoy Gateway and OPA authorize every call, Kyverno enforces policy at admission. Built for a KubeCon + CloudNativeCon talk.
 `Python` `Kubernetes` `SPIFFE/SPIRE` `Envoy Gateway` `OPA` `Kyverno` `Argo CD` `Terraform`
 
 **[agentcore-rag-mcp-server](https://github.com/skmahe1077/agentcore-rag-mcp-server)**: Cloud operations runbook assistant
-An incident-support agent built on Amazon Bedrock AgentCore that combines Retrieval-Augmented Generation over approved operational runbooks with seven MCP tools for permission checks, runbook search, and alarm/resource lookups. Strands Agents runs the agent, AgentCore Gateway exposes the MCP tools, JWT/Cognito authenticates callers, and authorization is re-derived from DynamoDB on every tool call rather than trusted to the model. Write actions require human approval.
+Incident-support agent on Amazon Bedrock AgentCore combining RAG over operational runbooks with seven MCP tools. Strands Agents runs the agent, JWT/Cognito authenticates, authorization is re-derived from DynamoDB on every call, and write actions require human approval.
 `Python` `Strands Agents` `Amazon Bedrock AgentCore` `MCP` `RAG` `Terraform` `Lambda` `DynamoDB`
 
 **[agentgateway_mcp_firewall](https://github.com/skmahe1077/agentgateway_mcp_firewall)**: MCP tool description security
-A three-layer defense for MCP tool access: agentgateway handles JWT/OAuth authentication and CEL-based per-tool RBAC, a custom MCP Tool Firewall scans every tool description with eight regex detectors plus an LLM-based semantic detector for prompt injection and data exfiltration patterns, and a kagent-deployed security-auditor agent runs natural-language audits and exposes an A2A interface for CI/CD security gates. MCP servers run as Kubernetes-native resources via kmcp.
+Three-layer defense for MCP tool access: agentgateway handles JWT/OAuth authentication and CEL-based RBAC, a custom firewall scans tool descriptions for prompt injection and data exfiltration patterns, and a kagent-deployed auditor agent runs natural-language audits via A2A.
 `Python` `MCP` `agentgateway` `kagent` `kmcp` `Kubernetes`
 
 **[multicloud-security-mcp](https://github.com/skmahe1077/multicloud-security-mcp)**: Multi-cloud security MCP server
-An MCP server unifying security visibility across AWS, Azure, and GCP: 47 tools spanning threat detection, IAM analysis, and compliance, normalized into a single risk-scored finding schema with cross-cloud correlation. Built in TypeScript with Zod-validated inputs, exponential-backoff retry, and read-only operations. Published to npm and PyPI.
+MCP server unifying security visibility across AWS, Azure, and GCP: 47 tools for threat detection, IAM analysis, and compliance with a normalized, risk-scored finding schema. Published to npm and PyPI.
 `TypeScript` `Node.js` `MCP` `AWS` `Azure` `GCP`
 
 **[multicloud-costopti-mcp](https://github.com/skmahe1077/multicloud-costopti-mcp)**: Multi-cloud cost optimization MCP server
-A companion MCP server applying the FinOps Inform/Optimize/Operate framework across AWS, Azure, and GCP: 43 tools for rightsizing, waste detection, and budget forecasting, normalized into a shared cost-item schema with priority-scored recommendations. Shares the same server-factory and retry-strategy design as multicloud-security-mcp. Published to npm and PyPI.
+Companion MCP server applying the FinOps framework across AWS, Azure, and GCP: 43 tools for rightsizing, waste detection, and budget forecasting with priority-scored recommendations. Published to npm and PyPI.
 `TypeScript` `Node.js` `MCP` `FinOps`
 
 **[aws-wa-mcp-server](https://github.com/skmahe1077/aws-wa-mcp-server)**: AWS Well-Architected MCP server
-An MCP server that runs live, read-only AWS Well-Architected Framework reviews across all six pillars, mapping findings to specific best-practice IDs plus CIS AWS Foundations Benchmark and NIST CSF controls, with a weighted per-pillar health score.
+MCP server running live, read-only AWS Well-Architected reviews across all six pillars, mapping findings to best-practice IDs plus CIS and NIST CSF controls, with a weighted health score.
 `Python` `MCP` `AWS` `boto3`
 
 **[vault-agentic-iam](https://github.com/skmahe1077/vault-agentic-iam)**: Non-human identity with HashiCorp Vault
-A demo built for an IBM TechXchange talk showing non-human identity for an autonomous incident-response agent using HashiCorp Vault's Agentic IAM: a dedicated Agent Registry identity, delegated on-behalf-of authorization, ceiling policies that cap blast radius, and ephemeral per-request authorization that expires immediately after use. Provisions a real EKS cluster, RDS instance, and HCP Vault Dedicated cluster via Terraform, running the secure flow against an insecure standing-credential path side by side.
+Demo for an IBM TechXchange talk: an incident-response agent uses Vault's Agentic IAM (Agent Registry identity, delegated authorization, ceiling policies, ephemeral per-request grants) contrasted against an insecure standing-credential path.
 `Terraform` `HashiCorp Vault Enterprise` `HCP` `EKS` `Shell`
 
 **[knative-serving-inference](https://github.com/skmahe1077/knative-serving-inference)**: AI inference scale-to-zero on EKS
-A FastAPI service serving a scikit-learn model on Knative Serving over a multi-AZ Amazon EKS cluster, scaling workloads to zero on idle and back up on demand via Karpenter-provisioned nodes. Includes a dedicated system node pool, Prometheus/Grafana monitoring, and separate demo and production-sized Knative service profiles.
+FastAPI service serving a scikit-learn model on Knative Serving over a multi-AZ EKS cluster, scaling to zero on idle via Karpenter, with Prometheus/Grafana monitoring and separate demo/production profiles.
 `Python` `FastAPI` `Knative Serving` `Karpenter` `Terraform` `Kubernetes`
 
 ---
