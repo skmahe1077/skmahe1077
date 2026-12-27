@@ -214,8 +214,7 @@ See all badges → [Credly profile](https://www.credly.com/users/mahendran-selva
 
 ---
 
-<details>
-<summary><h3>Conference Talks and Professional Recognitions</h3></summary>
+### Conference Talks and Professional Recognitions
 
 **Talks**
 - [Who Let the Agent in? Securing Agentic AI with Non-human Identity in Cloud Native Infrastructure](https://www.youtube.com/watch?v=yXCkXVS92zQ) – CNCF / KubeCon
@@ -254,8 +253,6 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 - DevOps Institute Ambassador – DevOps Institute
 - Calico Big Cat Ambassador – Project Calico
 - Foundation Member – FinOps
-
-</details>
 
 ---
 
