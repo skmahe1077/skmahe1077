@@ -261,14 +261,6 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 
 ---
 
-### Contact
-
-Open to AI Engineering, AI Platform Engineering, and Platform Engineering roles.
-
-- Portfolio: [devopstronaut.com](https://devopstronaut.com)
-- LinkedIn: [in/mahendran-selvakumar](https://www.linkedin.com/in/mahendran-selvakumar)
-- GitHub: [@skmahe1077](https://github.com/skmahe1077)
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=skmahe1077&style=for-the-badge&color=6E56CF" alt="Profile Views" />
 </p>
