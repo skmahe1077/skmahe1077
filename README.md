@@ -229,11 +229,14 @@ See all badges → [Credly profile](https://www.credly.com/users/mahendran-selva
 See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com/playlist?list=PLvZUNgq8Zue_qSv8O00eZNqVBHsGITKap)
 
 **Speaker recognitions**
-- [Agentics Day: MCP + Agents EU 2026](https://www.credly.com/badges/52b6e1fb-2a25-4226-84d1-b1af44bd789c/)
-- [Cloud Native AI + Inference Day North America 2026](https://www.credly.com/badges/7f2535a4-be02-4d30-80c5-6b4aa5dae777/)
-- [Cloud Native Sustainability Month 2026](https://www.credly.com/badges/f4fe343a-b0a1-4da7-915d-7b5cb192463d/)
-- [Organizer – Cloud Native Sustainability Month](https://www.credly.com/badges/65b71c86-b1f8-46dc-8516-8604323bec92/)
-- [Hackathon for MCP and AI Agents 2026 – Participant](https://www.credly.com/badges/743b0920-c10b-415c-8b22-6b09d5e88895/)
+
+<p align="left">
+<a href="https://www.credly.com/badges/52b6e1fb-2a25-4226-84d1-b1af44bd789c/"><img src="https://images.credly.com/size/150x150/images/f86ee113-48da-4ae4-b3fc-f525d8806502/blob" width="100" height="100" alt="Agentics Day: MCP + Agents EU 2026"/></a>
+<a href="https://www.credly.com/badges/7f2535a4-be02-4d30-80c5-6b4aa5dae777/"><img src="https://images.credly.com/size/150x150/images/4d20ca50-f858-4fa3-8c6e-43eeb1ab7d0b/blob" width="100" height="100" alt="Cloud Native AI + Inference Day North America 2026"/></a>
+<a href="https://www.credly.com/badges/f4fe343a-b0a1-4da7-915d-7b5cb192463d/"><img src="https://images.credly.com/size/150x150/images/afb12fcc-7f09-4f72-883c-e04f00131e40/blob" width="100" height="100" alt="Cloud Native Sustainability Month 2026"/></a>
+<a href="https://www.credly.com/badges/65b71c86-b1f8-46dc-8516-8604323bec92/"><img src="https://images.credly.com/size/150x150/images/9975053b-ceaf-4ce2-aab8-ae8b72e335eb/blob" width="100" height="100" alt="Organizer – Cloud Native Sustainability Month"/></a>
+<a href="https://www.credly.com/badges/743b0920-c10b-415c-8b22-6b09d5e88895/"><img src="https://images.credly.com/size/150x150/images/fdb6fd14-fed3-4cac-94b9-dabd35a239d9/blob" width="100" height="100" alt="Hackathon for MCP and AI Agents 2026"/></a>
+</p>
 
 **Professional recognitions**
 
