@@ -237,7 +237,9 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 
 **Professional recognitions**
 
-- [Agentic AI Foundation Senior Ambassador (Level 5)](https://www.credly.com/badges/1520bd9b-4a79-47b0-8b31-2b7bfb50ed68/) – The Linux Foundation
+<p align="left">
+<a href="https://www.credly.com/badges/1520bd9b-4a79-47b0-8b31-2b7bfb50ed68/"><img src="https://images.credly.com/size/150x150/images/613e5bb1-1fc5-4c2f-8de4-99bc0e9aa6ba/blob" width="100" height="100" alt="Agentic AI Foundation Senior Ambassador (Level 5)"/></a>
+</p>
 
 <p align="left">
 <a href="https://www.credly.com/badges/447708db-da74-4224-ba2c-b5d4b06d3cd1/"><img src="https://images.credly.com/size/150x150/images/067f61a9-e5b6-496c-98c4-d39364201753/Champions_2026.png" width="100" height="100" alt="IBM Champion 2026"/></a>
