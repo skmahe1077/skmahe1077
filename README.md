@@ -169,22 +169,7 @@ A FastAPI service serving a scikit-learn model on Knative Serving over a multi-A
 <a href="https://www.credly.com/badges/4bab3107-3c22-482d-a1be-a130a4a4c89d/"><img src="https://images.credly.com/size/150x150/images/024d0122-724d-4c5a-bd83-cfe3c4b7a073/image.png" width="100" height="100" alt="GitHub Foundations Certification"/></a>
 </p>
 
-- Kubecost Technical Certification
-
 See all badges → [Credly profile](https://www.credly.com/users/mahendran-selvakumar/badges)
-
-<details>
-<summary>Courses Completed</summary>
-
-- [Calico Virtualization Operator - Level 1 – Tigera](https://www.credly.com/badges/e4705361-636c-47c1-ba6d-984d620f7966/)
-- [Istio Service Mesh – KodeKloud](https://learn.kodekloud.com/user/certificate/6f917115-1fd5-4751-9b82-b4332d5ab9ac)
-- [Kustomize – KodeKloud](https://learn.kodekloud.com/user/certificate/3238ae3c-b642-42b7-9512-3b7d63683b36)
-- [Lens - Kubernetes IDE – KodeKloud](https://learn.kodekloud.com/user/certificate/96c6d981-4d6f-4acc-a898-0748f8f697c3)
-- [HashiCorp Consul – Udemy](https://www.udemy.com/certificate/UC-a13c86ac-d64a-40e7-b658-68380b960e05/)
-- [Kubernetes Administrator – Edureka](https://www.edureka.co/my-certificate/38da833a1b834eb65a746bbfc73263d3)
-- [LFC102: Inclusive Open Source Community Orientation](https://www.credly.com/earner/earned/badge/eb5e395e-b3c7-4931-b91e-2ff56a51fab5)
-
-</details>
 
 ---
 
