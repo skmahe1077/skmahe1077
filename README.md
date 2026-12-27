@@ -241,6 +241,7 @@ See full playlist → [Tech Talks & Conference Sessions](https://www.youtube.com
 **Professional recognitions**
 
 <p align="left">
+<a href="https://www.credly.com/badges/f3f231a5-82cb-4a93-8a24-8d0160ca7023/"><img src="https://images.credly.com/size/150x150/images/3a60c41d-1baf-4041-9d32-712f033848d0/blob" width="100" height="100" alt="Agentic AI Foundation Ambassador"/></a>
 <a href="https://www.credly.com/badges/1520bd9b-4a79-47b0-8b31-2b7bfb50ed68/"><img src="https://images.credly.com/size/150x150/images/613e5bb1-1fc5-4c2f-8de4-99bc0e9aa6ba/blob" width="100" height="100" alt="Agentic AI Foundation Senior Ambassador (Level 5)"/></a>
 <a href="https://www.credly.com/badges/dd71c7de-c0e8-4061-8c05-abf658aaaaef/"><img src="https://images.credly.com/size/150x150/images/dc49432e-1d89-4a4b-9f18-4b05a9bf71b6/image.png" width="100" height="100" alt="AWS Ambassador"/></a>
 </p>
